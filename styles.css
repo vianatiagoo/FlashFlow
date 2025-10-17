@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter;
+}
+
+body {
+  background-color: #e6f6ec;
+  min-height: 100vh;
+  width: 100%;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  color: #5b8f63;
+  font-size: 35px;
+  margin-bottom: 40px;
+  font-family: Sora;
+}
+
+.stats {
+  color: #3f5841 ;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.card {
+  width: 272px;
+  height: 240px;
+  background-color: #6df882;
+  border: 1px solid #3bf545;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.revealed {
+  background-color: #e3ffdd;
+}
+
+.question {
+  color: #000000;
+  font-size: 24px;
+}
+
+.answer {
+  color: #214939;
+  font-size: 16px;
+  text-align: center;
+}
+
+.indication {
+  color: #000000;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.button {
+  width: 124px;
+  height: 40px;
+  background-color: #056835;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: none;
+}
+
+.button:hover {
+  background-color: #79eb8e;
+}
